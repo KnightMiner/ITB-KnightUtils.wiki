@@ -5,7 +5,7 @@ local pawnMove = require(path .."libs/pawnMoveSkill")
 ```
 This library has different usage based on the complexity of the move skill, click the headers to be directed to detailed information on that type of usage.
 
-## [Basic skills](Pawn-Move-Skill/Pilot-Mods/Basic-Skills)
+## [Basic skills](Pawn-Move-Skill-|-Pilot-Mods-|-Basic-Skills)
 
 Basic usage is sufficient if 
 * Your pilot skill's `GetTargetArea` adds or removes specific spaces from the vanilla target area. Note this is only valid if the extra spaces are independent of move speed.
