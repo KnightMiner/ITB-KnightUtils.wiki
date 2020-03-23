@@ -84,4 +84,9 @@ end
 
 ## Real examples
 
-A real example of a mod that uses these is Janet Walker's `VanishSkill` from [tosx's Cauldron Pilots](https://subsetgames.com/forum/viewtopic.php?f=25&t=34325). Download the search for `VanishSkill` in `Scripts/skills.lua` for an example.
+Some examples usages of this library exist in [tosx's Cauldron Pilots](https://subsetgames.com/forum/viewtopic.php?f=25&t=34325) in the file.
+* Janet Walker's `VanishSkill`: Mech can teleport similarly to the example.
+* Marika Prochazka's `MaraSkill`: runs some logic to keep track of when the custom skill was used before running vanilla logic.
+* Karl Schraeder's `CyherSkills`: neutralizes negative terrain after movement
+
+Download that mod and check the file `Scripts/skills.lua` for examples.
