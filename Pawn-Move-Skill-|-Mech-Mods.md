@@ -40,7 +40,7 @@ Some mods have usecases that are more complex than either the regular or extende
 
 ## Real example
 
-If you want to see an example of a custom pawn movement skill, see [Chess Pawns](https://subsetgames.com/forum/viewtopic.php?f=25&t=35503):
+If you want to see an example of a custom pawn movement skill, see [Chess Pawns](/KnightMiner/ChessPawns):
 * Knight movement skill logic under `scripts/skills/knight.lua`
 * Rook movement skill logic under `scripts/skills/rook.lua`
 * King movement skill logic under `scripts/skills/king.lua`
