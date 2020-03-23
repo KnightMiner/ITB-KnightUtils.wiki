@@ -25,10 +25,16 @@ Extended usage is sufficient if:
 * Your pilot skill requires adding skill effects before movement.
 * You utilize Lemonymous's weaponPreview library.
 
+Using extended functions requires the mech mod to add specific compatibility with the Pawn Move Skill library, so if your code can be cleanly written as a basic skill that may be preferred.
+
 ### [Custom functions](Pawn-Move-Skill-|-Custom-Functions)
 
-If your move skill's behavior requires vanilla movement to function properly, you can create a custom move skill function. This will allow the mech to manually add compatibility for your pilot movement skill, and allows you to skip custom logic if they do not have support for your skill. This should be avoided if possible to reduce the need for custom logic.
+If your move skill's behavior requires vanilla movement to function properly, you can create a custom move skill function. This will allow the mech to manually add compatibility for your pilot movement skill, and allows you to skip custom logic if they do not have support for your skill.
+
+Custom functions should be avoided if possible as they require specific compatibility on the part of the mech mod to support.
 
 ## [Mech Mod Usage](Pawn-Move-Skill-|-Mech-Mods)
 
 This library does not need to be directly included to use in mech mods with custom move skills. Instead, mech mods can make a few small changes to make their move skills compatible with this library. The link in the header gives more details.
+
+If your mech mod does not add any custom pawn movement skills, no extra compatibility is needed.
