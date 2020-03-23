@@ -37,3 +37,11 @@ end
 ## Custom functions
 
 Some mods have usecases that are more complex than either the regular or extended `GetTargetArea` or `GetSkillEffect` allow. In those cases, they may define a custom function to use in their mod. See [List of Custom Functions](Pawn-Move-Skill-|-List-of-Custom-Functions) for a full list.
+
+## Real example
+
+If you want to see an example of a custom pawn movement skill, see [Chess Pawns](https://subsetgames.com/forum/viewtopic.php?f=25&t=35503):
+* Knight movement skill logic under `scripts/skills/knight.lua`
+* Rook movement skill logic under `scripts/skills/rook.lua`
+* King movement skill logic under `scripts/skills/king.lua`
+* See `scripts/pawns.lua` for pawn definitions
