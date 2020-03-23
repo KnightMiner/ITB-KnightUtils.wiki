@@ -81,3 +81,7 @@ function CustomSkill:GetSkillEffect(p1, p2)
   end
 end
 ```
+
+## Real examples
+
+A real example of a mod that uses these is Janet Walker's `VanishSkill` from [tosx's Cauldron Pilots](https://subsetgames.com/forum/viewtopic.php?f=25&t=34325). Download the search for `VanishSkill` in `Scripts/skills.lua` for an example.
