@@ -1,5 +1,7 @@
 To become compatible with most pilot mods, mechs mods with custom movement skills simply need to add extended versions of their movement functions, as described in the following sections. Mech mods can also add special compatibility with more complex pilot mods by adding specific functions to their move skill.
 
+Note that if your mech mod does not use custom movement skills, no extra compatibility is needed. Likewise, for units that do not support pilots, no compatibility is needed.
+
 ## `GetTargetAreaExt(p1, move)`
 
 This function allows the pilot mod to pass in a specific move speed instead of using `Pawn:GetMoveSpeed()`. Note that the `move` parameter is optional, if not provided it should default to `Pawn:GetMoveSpeed()`. This function is only required if the move skill implements a custom `GetTargetArea`.
