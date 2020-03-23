@@ -33,6 +33,7 @@ function My_Pawn_Move_Skill:GetSkillEffect(p1, p2)
   return self:GetSkillEffectExt(p1, p2)
 end
 ```
+Additionally, for best compatibility with the movement parameter from `GetTargetAreaExt`, you should avoid calls to `Pawn:GetMoveSpeed()` and instead calculate it based on the selected space.
 
 ## Custom functions
 
