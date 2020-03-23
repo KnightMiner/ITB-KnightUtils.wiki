@@ -84,7 +84,7 @@ end
 
 ## Real examples
 
-Some examples usages of this library exist in [tosx's Cauldron Pilots](https://subsetgames.com/forum/viewtopic.php?f=25&t=34325) in the file.
+Some examples usages of this library exist in [tosx's Cauldron Pilots](https://subsetgames.com/forum/viewtopic.php?f=25&t=34325):
 * Janet Walker's `VanishSkill`: Mech can teleport similarly to the example.
 * Marika Prochazka's `MaraSkill`: runs some logic to keep track of when the custom skill was used before running vanilla logic.
 * Karl Schraeder's `CyherSkills`: neutralizes negative terrain after movement
