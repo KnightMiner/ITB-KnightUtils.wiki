@@ -1,3 +1,11 @@
+## [`pawnMove.GetDefaultTargetArea(p1, move)`](/KnightMiner/ITB-KnightUtils/blob/master/libs/pawnMoveSkill.lua#L53-L59)
+
+This function is a convenient way to get the default logic for `Move:GetTargetArea` as the original is not safe to call (can lead to stack overflows). It includes the extended move parameter to set the move speed.
+
+## [`pawnMove.GetDefaultTargetArea(p1, move)`](/KnightMiner/ITB-KnightUtils/blob/master/libs/pawnMoveSkill.lua#L53-L59)
+
+This function is a convenient way to get the default logic for `Move:GetSkillEffect` as the original is not safe to call (can lead to stack overflows). It handles regular, leaping, and teleporting movement based on the pawn type, and includes the extended `ret` parameter to build on an existing `SkillEffect`
+
 ## [`pawnMove.OverridesTargetArea()`](/KnightMiner/ITB-KnightUtils/blob/master/libs/pawnMoveSkill.lua#L134-L138)
 
 This function is a simple check to determine if a pawn has a custom move skill that overrides `GetTargetArea`. It can be used to disable a pilot move skill if that would break compatibility, though generally you should provide an alternative (see below)
