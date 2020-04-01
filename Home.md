@@ -1,3 +1,10 @@
 This wiki contains descriptions of how to use each of the utilities in this repository.
 
 * [[Pawn Move Skill]]: A library to add compatibility between mech and pilot custom move skills
+
+
+## Modding notes 
+
+In addition to utility documentation, this wiki also contains a few miscellaneous pages on technical details that I did not want to become forgotten. A lot are based on a discussion on The Into the Breach Discord.
+
+* [Overriding `CreateEffect()`](Overriding-CreateEffect)
