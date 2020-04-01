@@ -21,11 +21,11 @@ Only the keys `cores`, `money`, `pilot`, `power`, `stock`, and `weapon` are save
 
 Credit to Lemonymous for some of the information that was documented in his `bonusStore` library.
 
-## Idempotence
+## Determinism and idempotence
 
-Any override from `CreateEffect()` has the possibility of running multiple times, passing in your old data. This means that if you make any changes involving randomization, to prevent the user from leaving and reentering the game to get a new random result, you need to set some sort of marker in the effect to prevent from running your randomization at every game reload. As mentioned above, only certain keys are saved.
+Any override from `CreateEffect()` has the possibility of running multiple times, passing in either the data from the last time you ran it or the original data. This means that if you have a random removal, you need to keep track of the original effect to ensure your list does not rapidly empty. This also means that for random changes, you need to set some sort of marker in the effect to prevent from running your randomization at every game reload (meaning the user can rerandomize by leaving and reentering the game).
 
-One key that works well as a marker is `stock` as in all cases except the store, `stock` does not matter. Any negative value is treated as unlimited, any positive as limited. Any other key will have an effect on the player when the instance is used.
+As mentioned above, only certain keys are saved. One key that works well as a marker is `stock` as in all cases except the store, `stock` does not matter. Any negative value is treated as unlimited, any positive as limited. Any other key will have an effect on the player when the instance is used.
 
 ## Reloading in memory
 
