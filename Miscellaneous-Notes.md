@@ -2,4 +2,4 @@ This page links is just a collection of links for miscelaneous technical modding
 
 ## Links
 
-* [[Overriding CreateEffect()|Overriding CreateEffect]]
+* [Overriding `CreateEffect()`](Overriding-CreateEffect)
