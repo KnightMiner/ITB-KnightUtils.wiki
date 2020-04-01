@@ -1,10 +1,10 @@
 Overriding the vanilla `CreateEffect()` function appears to be useful for modifying shop loot, time pod bonuses, and perfect island bonuses. However, it has a few challenges which are described on this page.
 
-## Limited Data
+## Limited data
 
 Only the keys `cores`, `money`, `pilot`, `power`, `stock`, and `weapon` are saved to the save file, any other data is discarded.
 
-## Many Usages
+## Many usages
 
 `CreateEffect()` is widely used throughout the game for many different rewards. The table below describes all the places it is seen in the game, and how to distinguish between different effects.
 
