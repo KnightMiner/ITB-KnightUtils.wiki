@@ -2,4 +2,4 @@
 
 ***
 
-[[Pawn Move Skill]]
+[[Pawn Move Skill]]<br>[[Sprites]]
