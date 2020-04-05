@@ -104,3 +104,22 @@ Generally, you should include the following animations and the relevant sprites 
 #### Hanger sprite
 
 Mechs load an additional sprite suffixed with `_h` (for example, `units/player/example_h.png`), which used as an overlay while in the hanger. If you add a mech that does not need a hanger sprite, such as a deploy that has multiple pallet variants, you can set the `NoHanger` flag to `true` to skip loading the sprite.
+
+### Example
+
+Below is an example from Chess Pawns for adding the knight mech sprites:
+```lua
+sprites.addMechs({
+  Name = "chess_knight",
+  Default         = { PosX = -20, PosY = -15 },
+  Animated        = { PosX = -20, PosY = -15, NumFrames = 5 },
+  Submerged       = { PosX = -20, PosY =  -6 },
+  Broken          = { PosX = -20, PosY = -15 },
+  SubmergedBroken = { PosX = -20, PosY =  -6 },
+  Icon            = {},
+})
+```
+
+This will add images for the knight when frozen/moving, standing still, submerged in water, broken, broken in water, and in UIs. All of the units have positions set, which unfortunately are best determined through trial and error. The ambient animation lasts 5 frames, and no other images are animated.
+
+This call would require the following images in `units/player`: `chess_knight.png`, `chess_knight_a.png`, `chess_knight_w.png`, `chess_knight_broken.png`, `chess_knight_w_broken.png`, `chess_knight_ns.png`. It also requires the the additional `chess_knight_h.png` since it is a mech.
