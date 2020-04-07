@@ -12,7 +12,7 @@ If using Paint.NET, simply click "Save As", and when the image settings box pops
 
 ## Errors calling `GetTargetArea` or `GetSkillEffect` within another skill
 
-Some libraries hook into `GetTargetArea` and `GetSkillEffect` to provide extra functionality, but this can lead to issues such as those libraries not fully working or in some cases stack overflows.
+Some libraries hook into `GetTargetArea` and `GetSkillEffect` to provide extra functionality, but this can lead to issues such as those libraries not fully working or in some cases stack overflows if you try to call these functions within another skill.
 
 ### Verify
 
