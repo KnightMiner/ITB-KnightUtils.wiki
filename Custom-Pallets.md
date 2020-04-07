@@ -1,5 +1,7 @@
 The Custom Pallet library handles adding custom mech pallets to Into the Breach in an efficient way. It will automatically migrate both vanilla pallets and pallets added by other libraries such as FURL to use this library.
 
+Note that this library is currently in Beta as I plan to implement a pallet chooser UI similar to the pilot chooser. It should automatically work with the latest version once I implement the UI, but until then please let me know on the Into the Breach discord if you use this library so I can contact you if I have to change anything. Once I have the UI functioning I intend to take this out of beta and I'll remove this notice.
+
 ## Importing
 
 To use this library in a mod, download the [latest version](/KnightMiner/ITB-KnightUtils/blob/master/libs/customPallets.lua) and paste it in `<your mod>/scripts/libs`.
