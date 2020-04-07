@@ -178,3 +178,7 @@ Example = Pawn:new {
   Name = "Example Pawn",
   ImageOffset = pallets.getOffset("FreezingInferno"),
 }
+
+### Other sprite loading
+
+Every time FURL is loaded, it will copy all pallets into its local pallet list and override the vanilla functions to get pallets, regardless of whether you add any pallets using FURL. Consider when migrating pallets from FURL to also migrate your sprite loading to my [[Sprites]] library. It has all the functionality of FURL and other useful functions.
