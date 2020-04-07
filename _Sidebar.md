@@ -3,11 +3,11 @@
 ***
 
 **Libraries**
-<br> [[Custom Pallets]]
-<br> [[Pawn Move Skill]]
-<br> [[Sprites]]
+* [[Custom Pallets]]
+* [[Pawn Move Skill]]
+* [[Sprites]]
 
 **Knowledge**
-<br> [[Changing Attack Order]]
-<br> [Overriding `CreateEffect()`](Overriding-CreateEffect)
-<br> [[Obscure Issues]]
+* [[Changing Attack Order]]
+* [Overriding `CreateEffect()`](Overriding-CreateEffect)
+* [[Obscure Issues]]
