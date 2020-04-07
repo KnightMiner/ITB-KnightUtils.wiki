@@ -178,6 +178,7 @@ Example = Pawn:new {
   Name = "Example Pawn",
   ImageOffset = pallets.getOffset("FreezingInferno"),
 }
+```
 
 ### Other sprite loading
 
