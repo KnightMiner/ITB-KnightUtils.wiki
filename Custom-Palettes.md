@@ -153,6 +153,7 @@ require(self.scriptPath.."FURL")(self, {
 
 To migrate, write it as follows
 ```lua
+local palettes = require(self.scriptPath .. "libs/customPalettes")
 palettes.addPalette({
   ID = "FreezingInferno",
   Name = "Freezing Inferno Fire and Ice",
@@ -182,6 +183,8 @@ Example = Pawn:new {
 ```
 Becomes:
 ```lua
+local path = mod_loader.mods[modApi.currentMod].scriptPath
+local palettes = require(path .. "libs/customPalettes")
 Example = Pawn:new {
   Name = "Example Pawn",
   ImageOffset = palettes.getOffset("FreezingInferno"),
