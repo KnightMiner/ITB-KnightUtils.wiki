@@ -3,7 +3,7 @@
 ***
 
 **Libraries**
-* [[Custom Pallets]]
+* [[Custom Palettes]]
 * [[Pawn Move Skill]]
 * [[Sprites]]
 
