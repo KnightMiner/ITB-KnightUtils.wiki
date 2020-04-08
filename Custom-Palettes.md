@@ -120,6 +120,10 @@ Gets the name of the palette for the given ID, or `nil` if no palette exists wit
 
 This gets the palette ID associated with the given image offset from a pawn, or `nil` if the offset has no palette. This is useful to determine which palette a pawn is using.
 
+### [`palettes.getIndexID(offset)`](/KnightMiner/ITB-KnightUtils/blob/master/libs/customPalettes.lua#L88-L93)
+
+This gets the palette ID associated with the given palette index from a pawn, or `nil` if the index has no palette. This determines which ID a call to `GetColorMap` would return.
+
 ## Migrating from FURL
 
 If you previously used FURL for your palette loading, only two changes are required to switch to this library
