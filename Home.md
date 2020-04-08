@@ -2,7 +2,7 @@
 
 This wiki contains descriptions of how to use each of the utilities in this repository.
 
-* [[Custom Pallets]]: A library to add custom mech pallets
+* [[Custom Palettes]]: A library to add custom mech palettes
 * [[Pawn Move Skill]]: A library to add compatibility between mech and pilot custom move skills
 * [[Sprites]]: A library to load various sprites and animations into the game
 
