@@ -46,20 +46,20 @@ Colors used by the Rift Walker palette are shown in the image below (credit to A
 
 #### Example
 
-The following example adds in a copy of Rusting Hulks' palette:
+The following example adds in a very lovely green palette:
 
 ```lua
 palettes.addPalette({
-  ID   = "RustingHulks",
-  Name = "Rusting Hulks Orange",
-  PlateHighlight = { 91, 255, 125},
-  PlateLight     = {203, 123,  53},
-  PlateMid       = {150,  58,  28},
-  PlateDark      = { 73,  36,  28},
-  PlateOutline   = { 32,  19,  16},
-  PlateShadow    = { 28,  28,  29},
-  BodyColor      = { 58,  51,  42},
-  BodyHighlight  = {104,  97,  89}
+  ID = "ACID_Vek",
+  Name = "ACID Green",
+  PlateHighlight = {214, 244, 209},
+  PlateLight     = {116, 217, 100},
+  PlateMid       = { 49, 143,  34},
+  PlateDark      = { 21,  61,  14},
+  PlateOutline   = {  9,  27,   6},
+  PlateShadow    = { 37, 109,  26},
+  BodyColor      = { 68, 198,  47},
+  BodyHighlight  = {179, 234, 171},
 })
 ```
 
@@ -67,16 +67,16 @@ The following example adds in two palettes at the same time:
 ```lua
 palettes.addPalette(
   {
-    ID   = "RustingHulks",
-    Name = "Rusting Hulks",
-    PlateHighlight = { 91, 255, 125},
-    PlateLight     = {203, 123,  53},
-    PlateMid       = {150,  58,  28},
-    PlateDark      = { 73,  36,  28},
-    PlateOutline   = { 32,  19,  16},
-    PlateShadow    = { 28,  28,  29},
-    BodyColor      = { 58,  51,  42},
-    BodyHighlight  = {104,  97,  89}
+    ID = "ACID_Vek",
+    Name = "ACID Green",
+    PlateHighlight = {214, 244, 209},
+    PlateLight     = {116, 217, 100},
+    PlateMid       = { 49, 143,  34},
+    PlateDark      = { 21,  61,  14},
+    PlateOutline   = {  9,  27,   6},
+    PlateShadow    = { 37, 109,  26},
+    BodyColor      = { 68, 198,  47},
+    BodyHighlight  = {179, 234, 171},
   },
   {
     ID   = "VekColors",
