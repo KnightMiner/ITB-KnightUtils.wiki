@@ -17,5 +17,5 @@ In addition to utility documentation, this wiki also contains a few miscellaneou
 ## Gists
 
 These are just pastes of information relevant at various times
-* [Lua Functions from C](https://gist.github.com/KnightMiner/809ac8a8bb57d324d5fe4f392328f1d0)
+* [Lua Functions from C](https://gist.github.com/KnightMiner/2f308a3747461748d6a2186d823e3424)
 * [Lua Changes in 1.2](https://gist.github.com/KnightMiner/d7889a8728b7b6b3c0ede8161ea15293)
