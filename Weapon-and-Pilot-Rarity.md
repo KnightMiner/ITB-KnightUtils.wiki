@@ -31,6 +31,7 @@ Weapons override `GetRarity` to calculate based on the weapon cost. The behavior
 * Island 1 has no minimum. However, no weapon costs less than 1 core, so the minimum is effectively 1.
 * Island 2 has a minimum of 2, so 0 and 1 core weapons will have the same rarity on this island.
 * Islands 3 and 4 have a minimum rarity of 1.
+
 Overall, this means any weapon costing 4 or more cores will never drop by default, acting the same as a rarity of 0.
 
 To manually set a rarity, it is necessary to override `GetRarity` to return your new value. Note that no matter what value you set, if the weapons's class does not match any in the current squad (based on `Game:IsMechClass`), it will have a rarity of 4. For reference, a class of `""`, meaning any class, always matches.
