@@ -11,3 +11,4 @@
 * [[Changing Attack Order]]
 * [Overriding `CreateEffect()`](Overriding-CreateEffect)
 * [[Obscure Issues]]
+* [[Weapon and Pilot Rarity]]
