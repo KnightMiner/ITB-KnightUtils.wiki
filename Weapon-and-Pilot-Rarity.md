@@ -2,16 +2,16 @@ Both weapons and pilots in Into the Breach support a rarity key which can be use
 
 ## Drop behavior
 
-When generating a drop, the game will first randomly choose a rarity class. Once a class is chosen, there is an equal chance of choosing any drop from that class that has not already been chosen in this run.
+When generating a drop, the game will first randomly choose a rarity. Once a rarity is chosen, there is an equal chance of choosing any drop matching that rarity to be dropped, as long as that drop that has not already been chosen in this run.
 
 If all weapons or pilots are chosen, the list is reshuffled so duplicates may start to appear.
 
-## Rarity classes
+## Rarities
 
-There are five usable rarity classes. Any rarity that is not in these classes will behave the same as class 0.
+There are five usable rarities. Any rarity that is not in these this list will behave the same as rarity 0.
 
-| Class | Behavior |
-|:------|:---------|
+| Rarity | Behavior |
+|:-------|:---------|
 | 0 | Does not drop ever. Typically rarity of 0 will never get added into the list in the first place |
 | 1 | 40% chance for the class to be chosen |
 | 2 | 30% chance for the class to be chosen |
@@ -28,10 +28,10 @@ To make a pilot never drop, but still be added to the mod loader list, one optio
 ### Weapons
 
 Weapons override `GetRarity` to calculate based on the weapon cost. The behavior will make the rarity of all weapons equal to the power cost plus 1, meaning a 2 core weapon will have a rarity of 3. The minimum rarity changes based on the island:
-* Island 1 has no minimum. However, no weapon costs less than 1 core, so the minimum is effectively 1.
-* Island 2 has a minimum of 2, so 0 and 1 core weapons will have the same rarity on this island.
-* Islands 3 and 4 have a minimum rarity of 1.
+* Island 1 has no maximum. However, any weapon costing 4 or more cores will never appear as its rarity will be invalid.
+* Island 2 has a maximum of 2, so weapons costing 1 or more cores are just as common.
+* Islands 3 and 4 have a maximum rarity of 1, so all weapons are just as likely.
 
-Overall, this means any weapon costing 4 or more cores will never drop by default, acting the same as a rarity of 0.
+Note that no matter what is returned from `GetRarity`, if the weapons's class does not match any in the current squad (based on `Game:IsMechClass`), it will have a rarity of 4. For reference, a class of `""`, meaning any class, always matches.
 
-To manually set a rarity, it is necessary to override `GetRarity` to return your new value. Note that no matter what value you set, if the weapons's class does not match any in the current squad (based on `Game:IsMechClass`), it will have a rarity of 4. For reference, a class of `""`, meaning any class, always matches.
+To manually set a rarity, it is necessary to override `GetRarity` to return your new value. Lemonymous's [shop library](https://github.com/Lemonymous/ITB-modding-libraries/blob/master/libs/shop.lua) will automatically override for you, allowing you to set a rarity using `lmn_CustomRarity`. Just note that setting the rarity to 2 or 3 may cause the weapon to be too common after the first island.
