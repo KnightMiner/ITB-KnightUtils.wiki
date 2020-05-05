@@ -13,6 +13,7 @@ In addition to utility documentation, this wiki also contains a few miscellaneou
 * [[Changing Attack Order]]
 * [Overriding `CreateEffect()`](Overriding-CreateEffect)
 * [[Obscure Issues]]: A page about some obscure issues you may run into when modding and how to deal with them.
+* [[Weapon and Pilot Rarity]]: A page explaining the game's rarity mechanics.
 
 ## Gists
 
