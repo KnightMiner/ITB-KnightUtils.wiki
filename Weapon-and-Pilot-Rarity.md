@@ -1,11 +1,5 @@
 Both weapons and pilots in Into the Breach support a rarity key which can be used to configure how often the pilot or weapon shows up in time pods, perfect island rewards, and the store.
 
-## Drop behavior
-
-When generating a drop, the game will first randomly choose a rarity. Once a rarity is chosen, there is an equal chance of choosing any drop matching that rarity to be dropped, as long as that drop that has not already been chosen in this run.
-
-If all weapons or pilots are chosen, the list is reshuffled so duplicates may start to appear.
-
 ## Rarities
 
 There are five usable rarities. Any rarity that is not in these this list will behave the same as rarity 0.
@@ -13,10 +7,15 @@ There are five usable rarities. Any rarity that is not in these this list will b
 | Rarity | Behavior |
 |:-------|:---------|
 | 0 | Does not drop ever. Typically rarity of 0 will never get added into the list in the first place |
-| 1 | 40% chance for the class to be chosen |
-| 2 | 30% chance for the class to be chosen |
-| 3 | 20% chance for the class to be chosen |
-| 4 | 10% chance for the class to be chosen |
+| 1 | 40% chance for the rarity to be chosen |
+| 2 | 30% chance for the rarity to be chosen |
+| 3 | 20% chance for the rarity to be chosen |
+| 4 | 10% chance for the rarity to be chosen |
+
+When generating a drop, the game will first randomly choose a rarity. Once a rarity is chosen, there is an equal chance of any drop matching that rarity to be dropped, as long as that drop that has not already been chosen in this run. If nothing matches the rarity, a new rarity is generated.
+
+If all weapons or pilots are chosen, the list is reshuffled so duplicates may start to appear.
+
 
 ## Defaults and setting rarity
 
