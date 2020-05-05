@@ -2,7 +2,9 @@ Both weapons and pilots in Into the Breach support a rarity key which can be use
 
 ## Drop behavior
 
-When generating a drop, the game will first randomly choose a rarity class. Once a class is chosen, there is an equal chance of choosing any drop from that class that has already been chosen in this run.
+When generating a drop, the game will first randomly choose a rarity class. Once a class is chosen, there is an equal chance of choosing any drop from that class that has not already been chosen in this run.
+
+If all weapons or pilots are chosen, the list is reshuffled so duplicates may start to appear.
 
 ## Rarity classes
 
