@@ -1,15 +1,15 @@
-**[[Home]]**
+### [[Home]]
 
 ***
 
-**Libraries**
+#### Libraries
 * [[Custom Palettes]]
 * [[Pawn Move Skill]]
 * [[Personality CSV]]
 * [[Save Data]]
 * [[Sprites]]
 
-**Knowledge**
+#### Knowledge
 * [[Changing Attack Order]]
 * [Overriding `CreateEffect()`](Overriding-CreateEffect)
 * [[Obscure Issues]]
