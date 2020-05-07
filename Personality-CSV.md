@@ -4,7 +4,7 @@ This Personality CSV library handles loading in pilot personality dialog from a 
 
 To use this library in a mod, download the [latest version](/KnightMiner/ITB-KnightUtils/blob/master/libs/personalityCSV.lua) and paste it in `<your mod>/scripts/libs`.
 
-The library can be loaded using the following two line from within your init function
+The library can be loaded using the following line within your init function:
 ```lua
 local personality = require(self.scriptPath .. "libs/personalityCSV")
 ```
