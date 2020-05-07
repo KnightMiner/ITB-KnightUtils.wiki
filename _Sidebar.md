@@ -5,6 +5,8 @@
 **Libraries**
 * [[Custom Palettes]]
 * [[Pawn Move Skill]]
+* [[Personality CSV]]
+* [[Save Data]]
 * [[Sprites]]
 
 **Knowledge**
