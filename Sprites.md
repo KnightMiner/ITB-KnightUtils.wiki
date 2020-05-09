@@ -64,6 +64,26 @@ sprites.addAnimation("effects", "custom_push", {Base = "airpush_0"})
 ```
 Creates the animation by extending `ANIMS.airpush_0` instead of `ANIMS.Animation`
 
+## [`sprites.addIcon(path, name, location)`](/KnightMiner/ITB-KnightUtils/blob/master/libs/sprites.lua#L71-L76)
+
+Adds a sprite as a skill effect icon. `location` must be a point of pixel offsets for the icon. Equivalent to adding a sprite and manually updating `Locations`.
+
+### Example
+
+Adding an icon as follows:
+
+```lua
+sprites.addIcon("combat/icons", "icon_deploy_mine", Point(-13,14))
+```
+
+Allows you to call the icon in a `SpaceDamage` as follows:
+
+```lua
+local damage = SpaceDamage(point, 0)
+damage.sImageMark = "combat/icons/icon_deploy_mine.png"
+ret:AddDamage(damage)
+```
+
 ## Unit animations
 
 ### Types
