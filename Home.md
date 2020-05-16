@@ -13,6 +13,7 @@ This wiki contains descriptions of how to use each of the utilities in this repo
 In addition to utility documentation, this wiki also contains a few miscellaneous pages on technical details that I did not want to become forgotten. A lot are based on a discussion on The Into the Breach Discord.
 
 * [[Changing Attack Order]]
+* [[Custom Color Map Challenges]]: Page describing the challenges to add a custom color map feature to the modloader.
 * [Overriding `CreateEffect()`](Overriding-CreateEffect)
 * [[Obscure Issues]]: A page about some obscure issues you may run into when modding and how to deal with them.
 * [[Weapon and Pilot Rarity]]: A page explaining the game's rarity mechanics.
