@@ -16,7 +16,7 @@ For most data in the save file, all you want is safety checks to make sure the d
 
 ### [`saveData.safeGet(data, ...)`](/KnightMiner/ITB-KnightUtils/blob/master/libs/saveData.lua#L13-L19)
 
-This function safely gets a piece of data from within a nested table. The first parameter, `data`, is typically your save game object. The `...` allows any number of parameters for keys to fetch within that table. If any key is `nil`, the function will return `nil.
+This function safely gets a piece of data from within a nested table. The first parameter, `data`, is typically your save game object. The `...` allows any number of parameters for keys to fetch within that table. If the value at any key is `nil`, the function will return `nil`.
 
 #### Example - Palette ID
 
