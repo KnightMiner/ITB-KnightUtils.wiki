@@ -2,6 +2,8 @@ The Custom Palette library handles adding custom mech palette to Into the Breach
 
 This library is currently in Beta while it is properly tested.
 
+For an example mod that uses this, see [Lost Palettes](https://github.com/KnightMiner/ITB-LostPalettes).
+
 ## Importing
 
 To use this library in a mod, download the [latest version](/KnightMiner/ITB-KnightUtils/blob/master/libs/customPalettes.lua) and paste it in `<your mod>/scripts/libs`.
