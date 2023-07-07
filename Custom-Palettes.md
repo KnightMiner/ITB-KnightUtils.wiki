@@ -1,3 +1,5 @@
+**This library is deprecated. The Modloader provides its own hooks for adding custom palettes which should be used instead.**
+
 The Custom Palette library handles adding custom mech palette to Into the Breach in an efficient way. It will automatically migrate both vanilla palettes and palettes added by other libraries such as FURL to use this library.
 
 This library is currently in Beta while it is properly tested.
