@@ -2,11 +2,14 @@
 
 This wiki contains descriptions of how to use each of the utilities in this repository.
 
-* [[Custom Palettes]]: A library to add custom mech palettes
 * [[Pawn Move Skill]]: A library to add compatibility between mech and pilot custom move skills
 * [[Personality CSV]]: A library to easily parse a CSV file containing pilot dialogue.
 * [[Save Data]]: A library to easily retrieve data from save data.
 * [[Sprites]]: A library to load various sprites and animations into the game
+
+In addition, the following legacy libraries exist:
+
+* [[Custom Palettes]]: A library to add custom mech palettes. The latest version of the modloader handles this directly.
 
 ## Modding notes 
 
