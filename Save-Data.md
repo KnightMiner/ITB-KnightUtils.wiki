@@ -68,7 +68,7 @@ Due to the way save data is structured, it is a lot more efficient to fetch data
 
 The following code iterates through a list of `BoardPawns` and checks the owner for multiple pawns:
 ```lua
-local owners = saveData.safeGet(GameData, "current", "colors", Pawn:GetId()+1)
+local owners = saveData.getAllPawns("owner")
 for _, pawn in ipairs(someListOfPawns) do
   local owner = owners[pawn:GetId()] -- note it may be nil if no owner
   if owner == Pawn:GetId() then
