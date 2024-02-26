@@ -26,7 +26,7 @@ The following code gets the color of a mech from save data based on it's pawn ID
 local color = saveData.safeGet(GameData, "current", "colors", Pawn:GetId()+1)
 ```
 
-### [`saveData.pountIndex(point, width)`](/KnightMiner/ITB-KnightUtils/blob/master/libs/saveData.lua#L30-L35)
+### [`saveData.pointIndex(point, width)`](/KnightMiner/ITB-KnightUtils/blob/master/libs/saveData.lua#L30-L35)
 
 This function will index a point to make it a valid table key. It is likely provided to you as part of `modApiExt` under the name of `p2idx`, but in case you want something independent of that library, this is available. It is used internally by this library as well.
 
